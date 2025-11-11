@@ -1,0 +1,29 @@
+- [The Lean Language Reference](https://lean-lang.org/doc/reference/stable/)
+- [Lean Game Server](https://adam.math.hhu.de)
+- [mathlib4](https://leanprover-community.github.io/mathlib4_docs/references.html)
+- [PhysLean](https://physlean.com)
+- [Benjamin Pierce](https://www.cis.upenn.edu/~bcpierce/)
+    - Software Foundations, [Resources](https://cs.uwaterloo.ca/~plragde/798/Resources.html)
+- Jeremy Avigad, [Books](https://www.andrew.cmu.edu/user/avigad/books.html)
+- Wen-Tsun Wu, [Mechanical Theorem Proving in Geometries](https://doi.org/10.1007/978-3-7091-6639-0)
+- [Franka Waaldijk](https://www.fwaaldijk.nl/mathematics.html)
+- Kevin Buzzard, [Formalizing Mathematics](https://www.ma.imperial.ac.uk/~buzzard/xena/formalising-mathematics-2024/)
+- Terence Tao, [A Lean companion to Analysis I](https://github.com/teorth/analysis)
+- L. E. J. Brouwer
+- Errett Bishop
+- Per Martin-Löf
+- Jean-Yves Girard
+- John C. Baez
+- Leibniz's *characteristica universalis*
+- [Homotopy Type Theory: Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
+- [Cubical Type Theory](https://ncatlab.org/nlab/show/cubical+type+theory)
+- [Higher Observational Type Theory](https://ncatlab.org/nlab/show/higher+observational+type+theory)
+- [Idris 2](https://github.com/idris-lang/Idris2)
+- [Cubical Agda](https://agda.readthedocs.io/en/stable/language/cubical.html)
+- [The ATS Programming Language](https://www.cs.bu.edu/~hwxi/atslangweb/)
+    - ["A (Not So Gentle) Introduction To Systems Programming In ATS" by Aditya Siram](https://www.youtube.com/watch?v=zt0OQb1DBko)
+- [CompCert](https://compcert.org/compcert-C.html)
+- [sel4](https://docs.sel4.systems/projects/sel4/api-doc.html)
+    - Tuna Cici, [seL4 Microkernel: Architecture](https://medium.com/@tunacici7/sel4-microkernel-architecture-130efb8d34d7)
+- [SPARKNaCl](https://github.com/rod-chapman/SPARKNaCl)
+- [HACL*](https://github.com/hacl-star/hacl-star)
