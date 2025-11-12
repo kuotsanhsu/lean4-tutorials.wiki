@@ -13,7 +13,15 @@
 - Errett Bishop
 - Per Martin-Löf
 - Jean-Yves Girard
+    - Girard's paradox: `Type : Type` is inconsistent.
+    - Linear Logic
+    - Geometry of Interaction
+    - Transcendental Syntax
+- Thierry Coquand
+- Xavier Leroy
 - John C. Baez
+- William Lawvere
+- Type theorists: Andrej Bauer, Egbert Rijke, Jonathan Sterling, Carlo Angiuli, Daniel Gratzer, Kuen-Bang Hou (Favonia), Robert Harper, Simon Huber, Anders Mörtberg, Thorsten Altenkirch, Ambrus Kaposi, Daniel Licata, Mike Shulman, Peter LeFanu Lumsdaine
 - Leibniz's *characteristica universalis*
 - [Homotopy Type Theory: Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
 - [Cubical Type Theory](https://ncatlab.org/nlab/show/cubical+type+theory)
@@ -23,6 +31,7 @@
 - Robert Atkey, [Syntax and Semantics of Quantitative Type Theory](https://bentnib.org/quantitative-type-theory.pdf)
 - [Idris 2](https://github.com/idris-lang/Idris2)
     - Oleg Grenrus, [Dependent Linear types in QTT](https://oleg.fi/gists/posts/2020-12-18-dependent-linear.html)
+- David Jaz Myers, [Structure-aware version control via observational bridge types](https://topos.institute/blog/2024-11-13-structure-aware-version-control-via-observational-bridge-types/)
 - [Cubical Agda](https://agda.readthedocs.io/en/stable/language/cubical.html)
 - [The ATS Programming Language](https://www.cs.bu.edu/~hwxi/atslangweb/)
     - ["A (Not So Gentle) Introduction To Systems Programming In ATS" by Aditya Siram](https://www.youtube.com/watch?v=zt0OQb1DBko)
