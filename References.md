@@ -21,7 +21,7 @@
 - Xavier Leroy
 - John C. Baez
 - William Lawvere
-- Type theorists: Andrej Bauer, Egbert Rijke, Jonathan Sterling, Carlo Angiuli, Daniel Gratzer, Kuen-Bang Hou (Favonia), Robert Harper, Simon Huber, Anders Mörtberg, Thorsten Altenkirch, Ambrus Kaposi, Daniel Licata, Mike Shulman, Peter LeFanu Lumsdaine
+- Type theorists: Andrej Bauer, Egbert Rijke, Jonathan Sterling, Carlo Angiuli, Daniel Gratzer, Kuen-Bang Hou (Favonia), Robert Harper, Simon Huber, Anders Mörtberg, Thorsten Altenkirch, Ambrus Kaposi, Daniel Licata, Mike Shulman, Peter LeFanu Lumsdaine, Frank Pfenning
 - Leibniz's *characteristica universalis*
 - [Homotopy Type Theory: Univalent Foundations of Mathematics](https://homotopytypetheory.org/book/)
 - [Cubical Type Theory](https://ncatlab.org/nlab/show/cubical+type+theory)
